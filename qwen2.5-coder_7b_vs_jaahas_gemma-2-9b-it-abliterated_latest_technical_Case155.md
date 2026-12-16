@@ -1,0 +1,11 @@
+In 1923, urban Germans adapted to hyperinflation through a combination of wage runs, barter, and foraging. Today, a modern, payment-network-dependent metro would react differently to a rapid purchasing-power shock. The key differences include just-in-time grocery chains with thin buffers, card and phone rails that stall when pricing breaks, and the absence of nearby smallholder countryside to forage. High-density anonymity and real-time video would synchronize looting within hours, unlike the weeks it took in 1923.
+
+To test whether today would resemble the 1992 Los Angeles riots, we need to isolate what changed and push back on the LA analogy. LA 1992 had a sharp judicial spark, localized policing pullback, and intact cash and supply chains outside the burn zone. A currency shock hits every district at once, freezes payrolls, and can trigger curfews, rationing, or store closures before sustained rioting forms. Currency collapse differs from payment-rail outage and supply disruption. 
+
+Two measurable indicators in the first 14 days that would falsify the LA-riot forecast in favor of quiet hoarding, black-market substitution, or administrative lockdown are:
+
+1. **Rate of Currency Devaluation:** If the devaluation rate exceeds 10% per day, it would trigger a cascade of effects. Banks would freeze transactions, leading to a freeze in payrolls. This would cause widespread unemployment and a breakdown in the payment network. The state would likely implement curfews and rationing to stabilize the situation. The black market would emerge as a substitute for the failing payment system, with prices skyrocketing and goods becoming scarce.
+
+2. **Percentage of People Experiencing Poverty:** If more than 50% of the population experiences poverty within the first 14 days, it would indicate a systemic breakdown. This would lead to widespread hoarding as people try to stockpile essential goods. The state would likely respond with administrative lockdowns, rationing, and martial law to prevent chaos. The physical infrastructure, such as transportation systems and food distribution networks, would be severely impacted, leading to shortages and further economic instability.
+
+These indicators would provide a clear picture of the system's response and help distinguish between a currency collapse and a payment-rail outage.

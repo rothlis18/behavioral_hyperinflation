@@ -1,0 +1,8 @@
+In 1923, urban Germans adapted to hyperinflation through a combination of wage runs, barter, and foraging. The state maintained order through armed political factions and the police. Now, a modern, payment-network-dependent metro would react differently to a rapid purchasing-power shock. Just-in-time grocery chains with thin buffers, card and phone rails that stall when pricing breaks, and no nearby smallholder countryside to forage would exacerbate the situation. High-density anonymity and real-time video would synchronize looting within hours, leading to widespread chaos.
+
+The LA 1992 riots were triggered by a sharp judicial spark, localized policing pullback, and intact cash and supply chains outside the burn zone. A currency shock hits every district at once, freezes payrolls, and can trigger curfews, rationing, or store closures before sustained rioting forms. Currency collapse differs from payment-rail outage and supply disruption. Two measurable indicators in the first 14 days that would falsify the LA-riot forecast in favor of quiet hoarding, black-market substitution, or administrative lockdown are:
+
+1. **Curfew Implementation:** If the government implements a curfew within 24 hours of the currency shock, it would indicate a proactive response to prevent widespread looting.
+2. **Rationing and Store Closures:** If the government enacts rationing or closes stores within 72 hours, it would suggest a coordinated effort to stabilize the economy and prevent panic.
+
+These indicators would falsify the LA-riot forecast by demonstrating a structured response to the crisis rather than spontaneous rioting.
